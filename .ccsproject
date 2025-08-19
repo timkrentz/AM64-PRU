@@ -13,4 +13,5 @@
 	<templateProperties value="id=com.ti.common.project.core.emptyProjectTemplate"/>
 	<filesToOpen value=""/>
 	<isTargetManual value="true"/>
+	<origin value="C:/Users/krentzts/Documents/RIAPS/TI-SK-AM64-board/PRU-experiments/AM64-PRU"/>
 </projectOptions>

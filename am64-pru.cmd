@@ -46,4 +46,7 @@ SECTIONS
     .data    > DM_LOCAL, PAGE 1
     .fardata > DM_LOCAL, PAGE 1
     .noinit (NOINIT) > DM_LOCAL, PAGE 1
+    /* (NOINIT) is to prevent a bug where the C runtime gets stuck trying to initialize
+    this region of memory, and it never jumps to main()
+    */
 }

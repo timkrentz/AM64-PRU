@@ -6835,6 +6835,9 @@ struct pru_uart
 };
 
 
+// Doing these forces the compiler to generate instruction that calculate
+// a complete address, avoiding use of offset instructions, which have that
+// >256 bug
 
 #define PRU_INTC ((volatile struct pru_intc*) 0x00020000U)
 #define PRU_CTRL ((volatile struct pru_ctrl*) 0x00022000U)
